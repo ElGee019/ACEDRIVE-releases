@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — ACEDRIVE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">ACEDRIVE</a>
+    <nav aria-label="Legal and support">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a href="notices.html">Third-party notices</a>
+    </nav>
+  </header>
+  <main>
+    <h1>ACEDRIVE privacy policy</h1>
+    <p><strong>Version 1.0 — published 2026-12-20.</strong>
+    <strong>Last updated:</strong> 2026-12-20.</p>
+    <p>This policy describes the client and gateway as they are today; change it
+    whenever the data flow changes.</p>
+    <h2>1. Who is responsible</h2>
+    <p>ACEDRIVE is an unofficial overlay for Assetto Corsa EVO. The controller of the
+    personal data described here is:</p>
+    <ul>
+    <li><strong>Lieven Gouwy</strong></li>
+    <li>M. Verdoncklaan 15, 9050 Ghent, Belgium</li>
+    <li>Privacy contact: <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong></li>
+    <li>Support contact: <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong></li>
+    </ul>
+    <p>We have not appointed a data protection officer; the contacts above handle
+    privacy requests directly.</p>
+    <h2>2. What this policy covers</h2>
+    <p>This policy covers the ACEDRIVE desktop application, the online leaderboards and
+    market it talks to, and the ACEDRIVE gateway that fronts them. It does not cover
+    Assetto Corsa EVO itself (Kunos Simulazioni / 505 Games), Steam, Discord, GitHub
+    or any other service you reach through your own accounts. Those services have
+    their own privacy policies.</p>
+    <p>The overlay works offline. If you never go online, the only data ACEDRIVE
+    creates stays on your PC (section 8).</p>
+    <h2>3. What we process</h2>
+    <p>ACEDRIVE has no account form and no password. On first start the gateway issues
+    an <strong>anonymous identity</strong>: a random identifier (a Firebase uid) that is not tied
+    to your name, e-mail address or Steam account. You choose a display name later.</p>
+    <table>
+    <thead>
+    <tr>
+    <th>What</th>
+    <th>Examples</th>
+    <th>Why</th>
+    <th>Legal basis</th>
+    <th>Kept</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Anonymous identity</td>
+    <td>Firebase uid, an install id stored in <code>%LocalAppData%\AceDrive</code></td>
+    <td>Sign you in without a password; keep your rows yours</td>
+    <td>Contract (Art. 6(1)(b) GDPR)</td>
+    <td>While your identity exists</td>
+    </tr>
+    <tr>
+    <td>Display name</td>
+    <td>The name you claim, and the claim that reserves it</td>
+    <td>Show you on boards; keep names unique</td>
+    <td>Contract for display; legitimate interest for the uniqueness claim (Art. 6(1)(f))</td>
+    <td>While the claim exists</td>
+    </tr>
+    <tr>
+    <td>Gameplay records</td>
+    <td>XP, distance per car and country, best shift earnings, road-test times and braking/top-speed results</td>
+    <td>The leaderboards and the career's online half</td>
+    <td>Contract (Art. 6(1)(b))</td>
+    <td>While the service runs, or until you delete them</td>
+    </tr>
+    <tr>
+    <td>Market records</td>
+    <td>A listing's car model, price, odometer, condition, seller name, timestamps</td>
+    <td>Buying and selling cars between players</td>
+    <td>Contract (Art. 6(1)(b))</td>
+    <td>Until the listing expires, is sold or is withdrawn</td>
+    </tr>
+    <tr>
+    <td>Valuation entries</td>
+    <td>Car score, jobs completed, condition, entry time, 48-hour expiry</td>
+    <td>The market's valuation board</td>
+    <td>Contract (Art. 6(1)(b))</td>
+    <td>48 hours</td>
+    </tr>
+    <tr>
+    <td>Technical and security data</td>
+    <td>IP address the gateway sees, request time and size, rate-limit counters, error codes, client and OS version where a log records them</td>
+    <td>Deliver and protect the service: rate limiting, abuse and cheat detection, debugging an outage</td>
+    <td>Legitimate interest (Art. 6(1)(f))</td>
+    <td>Gateway logs up to 30 days; security counters while your identity exists</td>
+    </tr>
+    <tr>
+    <td>Support messages</td>
+    <td>What you write to us, plus diagnostics you choose to send</td>
+    <td>Answer you and fix the bug</td>
+    <td>Consent when you send diagnostics (Art. 6(1)(a)); legitimate interest for the support relationship</td>
+    <td>Up to 24 months after the conversation closes</td>
+    </tr>
+    <tr>
+    <td>Crash reports and logs</td>
+    <td>The local log file, copied by you or attached to an e-mail</td>
+    <td>Diagnose a crash</td>
+    <td>Consent (you decide to send it)</td>
+    <td>On your PC until you delete it; if you send it, with the support thread</td>
+    </tr>
+    </tbody>
+    </table>
+    <p>We do <strong>not</strong> collect: your real name, e-mail address (unless you write to us),
+    address, phone number, payment data, precise location, contacts, advertising
+    identifiers, or the contents of your microphone.</p>
+    <h3>Microphone and voice</h3>
+    <p>Voice commands are optional. When enabled, the microphone audio is processed
+    <strong>on your PC</strong> by a bundled speech model and is never uploaded to us. The
+    recognised words are used locally to trigger an action. You can turn voice off
+    at any time, and every voice action also has a key or click.</p>
+    <h3>No analytics, no ads, no sale</h3>
+    <p>The client contains no analytics SDK, no advertising SDK and no tracking pixel.
+    It sets no cookies. We do not sell personal data and we do not share it for
+    cross-context behavioural advertising. There is no profiling that produces legal
+    effects.</p>
+    <h2>4. Who else processes it</h2>
+    <p>We use these processors and recipients. Each is bound by a data processing
+    agreement or equivalent terms.</p>
+    <ul>
+    <li><strong>Google Ireland Limited / Google LLC (Firebase Authentication and Cloud
+    Firestore).</strong> Hosts the anonymous identity, the boards, the market and the
+    valuation entries. Database region: <code>europe-west1</code>. Google may process support
+    and operational data outside the EEA; transfers rely on the European
+    Commission's Standard Contractual Clauses and, where applicable, the EU-US
+    Data Privacy Framework.</li>
+    <li><strong>Cloudflare, Inc. (Workers, DNS, rate limiting).</strong> Runs the gateway that
+    issues identities and validates writes. Cloudflare sees the IP address of each
+    request and keeps request logs for a short operational period (section 5).
+    Transfers outside the EEA rely on the Standard Contractual Clauses and the
+    EU-US Data Privacy Framework.</li>
+    <li><strong>GitHub, Inc. / Microsoft Corporation (release downloads and update feed).</strong>
+    Hosts the installer and the update packages. When the client checks for
+    updates or you download a build, GitHub sees your IP address and user agent.
+    Transfers outside the EEA rely on the Standard Contractual Clauses.</li>
+    <li><strong>Proton AG (Proton Mail).</strong> Hosts the support, privacy and security inbox at
+    <a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a>. Switzerland has an
+    EU adequacy decision.</li>
+    </ul>
+    <p>We do not otherwise disclose data unless the law requires it or it is necessary
+    to establish, exercise or defend a legal claim. If ACEDRIVE is ever transferred
+    to another operator, data may move with it under the same policy; you will be
+    told before that happens.</p>
+    <h2>5. How long we keep it</h2>
+    <table>
+    <thead>
+    <tr>
+    <th>Data</th>
+    <th>Retention</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>Leaderboard rows and display-name claims</td>
+    <td>While the service runs. Deleted on request; a deleted display name leaves a tombstone (the claimed name and date, without your uid) so another player cannot take over a name a ban or a deletion was meant to remove.</td>
+    </tr>
+    <tr>
+    <td>Market listings</td>
+    <td>Until expiry, sale or withdrawal.</td>
+    </tr>
+    <tr>
+    <td>Valuation entries</td>
+    <td>48 hours.</td>
+    </tr>
+    <tr>
+    <td>Gateway request logs and security counters</td>
+    <td>Up to 30 days.</td>
+    </tr>
+    <tr>
+    <td>Firestore backups</td>
+    <td>90 days, then automatically deleted by the bucket's lifecycle rule.</td>
+    </tr>
+    <tr>
+    <td>Support conversations</td>
+    <td>Up to 24 months after the last message.</td>
+    </tr>
+    <tr>
+    <td>Data on your PC</td>
+    <td>Until you delete it (section 8).</td>
+    </tr>
+    </tbody>
+    </table>
+    <p>Where a legal obligation requires a longer period (for example a tax or
+    accounting duty), that data is kept only for as long as the law requires and is
+    restricted to that purpose.</p>
+    <h2>6. Your rights</h2>
+    <p>Under the GDPR you can:</p>
+    <ul>
+    <li><strong>access</strong> the data we hold about you and receive a copy;</li>
+    <li><strong>rectify</strong> a wrong display name or record;</li>
+    <li><strong>erase</strong> your data (section 7);</li>
+    <li><strong>restrict</strong> or <strong>object</strong> to processing based on legitimate interest;</li>
+    <li><strong>port</strong> the data you gave us, in a machine-readable format;</li>
+    <li><strong>withdraw consent</strong> at any time, without affecting processing that already
+    happened (for example, ask us to delete a diagnostics report you sent);</li>
+    <li><strong>complain</strong> to a supervisory authority. In Belgium that is the
+    Gegevensbeschermingsautoriteit / Autorité de protection des données,
+    Drukpersstraat 35, 1000 Brussels, <a href="https://www.gegevensbeschermingsautoriteit.be">www.gegevensbeschermingsautoriteit.be</a>.
+    You may also complain in your country of residence.</li>
+    </ul>
+    <p>To exercise a right, e-mail <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong> from any address and tell us the
+    display name or the uid shown in the overlay's diagnostics. We answer within one
+    month; if a request is complex we may extend that by two further months and will
+    tell you why.</p>
+    <h2>7. Deleting your online data</h2>
+    <p>You can ask us to delete your online data at <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong>. We remove:</p>
+    <ul>
+    <li>your leaderboard rows (XP, car and country distance, road-test results, shift
+    records, car boards);</li>
+    <li>your market listings and claims;</li>
+    <li>your valuation entries;</li>
+    <li>your identity and its session, so the next start creates a fresh anonymous
+    identity.</li>
+    </ul>
+    <p>What remains, and why:</p>
+    <ul>
+    <li><strong>the display-name tombstone</strong> (the name and the claim date, without your
+    uid), so the name is not silently freed to someone else;</li>
+    <li><strong>aggregate rows that are not about you</strong> (a car's total distance across all
+    players, a country's total);</li>
+    <li><strong>backups for up to 90 days</strong>, after which the lifecycle rule removes them;</li>
+    <li><strong>security logs for up to 30 days</strong>, kept to defend against abuse.</li>
+    </ul>
+    <p>Deletion is free and does not require a reason. We confirm by e-mail when it is
+    done, normally within 30 days. An in-app deletion action is planned; until it
+    ships, the e-mail route above is the supported path.</p>
+    <h2>8. Data on your own PC</h2>
+    <p>ACEDRIVE keeps its career, settings and logs on your machine:</p>
+    <ul>
+    <li><code>%AppData%\AceDrive</code> — saves, presets, backups and the log;</li>
+    <li><code>%LocalAppData%\AceDrive</code> or the Velopack install folder — the program and the
+    anonymous session file.</li>
+    </ul>
+    <p>These files are yours. We cannot read them unless you send them to us. A bug
+    report should contain the log, not the save folder: the saves hold your career
+    and your display name. <strong>RESET GAME</strong> in the overlay removes the active career's
+    files and keeps a second career slot, your presets and the update file; deleting
+    <code>%AppData%\AceDrive</code> removes everything local.</p>
+    <h2>9. Children</h2>
+    <p>ACEDRIVE is not intended for children under 16. We do not knowingly process
+    data of children under 16. If you believe a child under 16 has used the online
+    features, contact <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong> and we will delete the data.</p>
+    <h2>10. Security</h2>
+    <p>The client carries no database credential: writes go through the gateway, which
+    authenticates your anonymous identity, validates each write and applies rate
+    limits. Traffic uses TLS. Firestore rules deny direct client writes. Backups are
+    access-controlled. No system is perfectly secure; if you find a vulnerability,
+    report it to <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong> rather than exploiting it.</p>
+    <h2>11. Changes</h2>
+    <p>We may update this policy when the data flow changes. The version and date at the
+    top change with it. A material change is announced in the release notes and, for
+    players who have an online identity, in the overlay's update prompt before the
+    new build is applied. Continuing to use the online features after a change means
+    you accept the updated policy; if you do not, you can play offline or ask us to
+    delete your data.</p>
+    <h2>12. Contact</h2>
+    <p>Privacy: <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong>
+    Security: <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong>
+    Support: <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong>
+    Postal: Lieven Gouwy, M. Verdoncklaan 15, 9050 Ghent, Belgium</p>
+  </main>
+  <footer>
+    <p>ACEDRIVE is an unofficial overlay for Assetto Corsa EVO and is not affiliated with Kunos Simulazioni or 505 Games.</p>
+    <p>Contact: <a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a> · <a href="https://discord.gg/zmCVncEGZn">Discord</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — ACEDRIVE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">ACEDRIVE</a>
+    <nav aria-label="Legal and support">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html" aria-current="page">Support</a>
+      <a href="notices.html">Third-party notices</a>
+    </nav>
+  </header>
+  <main>
+    <h1>ACEDRIVE support</h1>
+    <p><strong>Version 1.0 — published 2026-12-20.</strong>
+    <strong>Last updated:</strong> 2026-12-20.</p>
+    <p>This page is the support contract for the beta: where to ask, what to send, how
+    fast we answer, and the problems we already know about. It is shipped with the
+    program and linked from the overlay's <strong>SET UP ACEDRIVE → SUPPORT</strong> block.</p>
+    <h2>1. Where to ask</h2>
+    <table>
+    <thead>
+    <tr>
+    <th>Channel</th>
+    <th>Address</th>
+    <th>Use it for</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <td>E-mail</td>
+    <td><strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong></td>
+    <td>Bugs, install problems, bans, account and data questions</td>
+    </tr>
+    <tr>
+    <td>Discord</td>
+    <td><strong><a href="https://discord.gg/zmCVncEGZn">discord.gg/zmCVncEGZn</a></strong></td>
+    <td>Quick questions, beta chat, patch announcements</td>
+    </tr>
+    <tr>
+    <td>Privacy</td>
+    <td><strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong></td>
+    <td>Access, deletion and other GDPR requests</td>
+    </tr>
+    <tr>
+    <td>Security</td>
+    <td><strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong></td>
+    <td>A vulnerability, privately — never in a public channel</td>
+    </tr>
+    </tbody>
+    </table>
+    <p>All three e-mail addresses are the same mailbox; put Privacy, Security or Ban in
+    the subject so it is routed quickly.</p>
+    <p><strong>Response target: best effort, within 48 hours on working days.</strong> This is a
+    one-person project during beta, not a 24/7 service. A crash that blocks the beta
+    is looked at first; a cosmetic issue may wait for the next build.</p>
+    <h2>2. Before you write</h2>
+    <ol>
+    <li>Start the overlay again and note whether the problem repeats.</li>
+    <li>Note the build: <strong>SET UP ACEDRIVE → BUILD</strong> shows version, channel, commit
+    and build date.</li>
+    <li>Copy the diagnostics (section 3) and attach the newest log file.</li>
+    <li>Say what you did, what you expected and what happened. A screenshot helps.</li>
+    </ol>
+    <h2>3. Diagnostics and logs</h2>
+    <p><strong>SET UP ACEDRIVE → SUPPORT → COPY DIAGNOSTICS</strong> copies a short text report:</p>
+    <ul>
+    <li>version, channel, commit and build date;</li>
+    <li>Windows version and build, architecture, .NET runtime;</li>
+    <li>EVO running / shared memory attached, or why not;</li>
+    <li>online mode (gateway/offline) and session state;</li>
+    <li>VR mode, and for each window: whether it is listable (<code>WS_EX_APPWINDOW</code> /
+    <code>WS_EX_TOOLWINDOW</code>), visible, DWM-cloaked, topmost, its monitor and DPI, which
+    VR runtime is running (SteamVR, Oculus, Virtual Desktop, …);</li>
+    <li>save schema version;</li>
+    <li>the last 200 lines of today's log, with your Windows user name replaced by
+    <code>%USERPROFILE%</code> (the rest is yours; nothing is uploaded).</li>
+    </ul>
+    <p><strong>OPEN LOG FOLDER</strong> opens <code>%AppData%\AceDrive\logs</code>. The current file is
+    <code>acedrive.log.MM-dd</code>; yesterday's file is kept beside it.</p>
+    <p>Paste the report into your message. If it is long, attach it as a <code>.txt</code> file.
+    Never send the whole <code>%AppData%\AceDrive</code> folder: it contains your career.</p>
+    <p>When the overlay crashes, a dialog offers the same two actions. The crash is
+    written to the log before the dialog appears.</p>
+    <h2>4. Known issues and fixes</h2>
+    <h3>Windows says &quot;Unknown publisher&quot; or SmartScreen blocks the download</h3>
+    <p>Expected. This beta build is unsigned, so Windows has no publisher name to
+    show. Follow <code>UNSIGNED.md</code> beside the download: check the hash against
+    <code>SHA256SUMS</code>, then choose <strong>More info → Run anyway</strong>. Never disable SmartScreen
+    or Defender to run ACEDRIVE.</p>
+    <p>On Windows 11 with <strong>Smart App Control</strong> on, an unsigned build is blocked
+    outright and has no Run anyway. Do not turn Smart App Control off for ACEDRIVE
+    (it cannot be turned back on without reinstalling Windows); wait for the signed
+    build.</p>
+    <h3>The overlay opens but says it is waiting for EVO</h3>
+    <p>ACEDRIVE reads the game's shared memory read-only. Launch EVO and enter
+    freeroam; the overlay attaches within a second or two. If it never attaches:</p>
+    <ol>
+    <li>Check the game is the Steam PC version, not a demo or a modified build.</li>
+    <li>A game update can rename the shared-memory mapping. Update ACEDRIVE; if that
+    does not help, send the diagnostics — the mapping name and game version are
+    in the log.</li>
+    <li>Another telemetry app is not the cause: several readers can attach at once.</li>
+    </ol>
+    <h3>Voice does not work</h3>
+    <ul>
+    <li>The microphone is optional and never gates an action. Every command has a key
+    or a click.</li>
+    <li>The first voice page asks for consent; without it the microphone stays off.</li>
+    <li>No microphone, a disabled capture device, or a Bluetooth headset in &quot;hands
+    free&quot; mode can all leave voice off. The overlay says so at startup.</li>
+    <li>The bundled model understands English commands; the UI language does not
+    change the wake phrase.</li>
+    </ul>
+    <h3>Boards are empty or the overlay says it is offline</h3>
+    <p>Expected when there is no network, during a Cloudflare/Firebase outage, or when
+    the free daily allowance is exhausted — the boards go offline rather than
+    charging a card. Offline play is unaffected and local records still count. If
+    the overlay is online but a single board is empty, send the diagnostics with the
+    board name.</p>
+    <h3>The download or update fails</h3>
+    <ul>
+    <li>The update check needs <code>github.com</code> to be reachable; a corporate proxy or
+    firewall can block it.</li>
+    <li>If the update downloads but does not apply, close the overlay completely and
+    start it again. A package that fails twice is not retried; send the log.</li>
+    <li>An update never runs mid-shift: it is applied when you close the overlay.</li>
+    <li>If a new build misbehaves, the rollback steps are in the release notes; your
+    saves are snapshotted to <code>%AppData%\AceDrive\backups\&lt;old version&gt;\</code> before
+    the swap.</li>
+    </ul>
+    <h3>Antivirus quarantines the installer</h3>
+    <p>This unsigned beta, like any new binary without a public-CA signature, is a
+    common false positive. Do not add an exclusion you are not comfortable with.
+    Send us the detection name and the installer hash; we report false positives to
+    the vendor. The hash is beside the download in <code>SHA256SUMS</code>.</p>
+    <h3>The panel does not appear in game</h3>
+    <p>The overlay is an external window. Run the game in <strong>borderless</strong> or <strong>windowed</strong>
+    mode; exclusive fullscreen can keep the panel behind the game. The hotkey is
+    shown in <strong>SET UP ACEDRIVE</strong> and can be changed there.</p>
+    <h3>RESET GAME did not remove a second career</h3>
+    <p>RESET GAME removes the active career's files. A second career slot is kept on
+    purpose, as are presets and the update file. Deleting <code>%AppData%\AceDrive</code>
+    removes everything local. Uninstalling keeps that folder on purpose, so a
+    reinstall continues the careers.</p>
+    <h2>5. Data requests</h2>
+    <p>Deletion, access and correction requests go to <strong><a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a></strong>; see
+    <a href="privacy.html">PRIVACY.md</a>. Tell us the display name or the uid from the diagnostics. We
+    answer within one month and normally delete within 30 days. A deleted display
+    name leaves a tombstone so it cannot be re-claimed by someone else.</p>
+    <h2>6. What we will not do</h2>
+    <ul>
+    <li>We will not ask for your Steam password, your Windows password or a remote
+    session to your PC.</li>
+    <li>We will not ask you to disable Defender, SmartScreen or your firewall.</li>
+    <li>We will not send an updated build as an e-mail attachment or a Discord file;
+    downloads only come from the official release page.</li>
+    <li>We will not read your saves unless you send them and ask us to.</li>
+    </ul>
+    <h2>7. Beta scope</h2>
+    <p>The beta is invite-only, 25–50 testers, mixed hardware. It uses the <strong>beta</strong>
+    channel; stable comes after two waves. Beta builds may change saves and online
+    data, and a beta is not a promise that every feature survives to 1.0. See
+    <code>BETA.md</code> for the program and its exit criteria.</p>
+  </main>
+  <footer>
+    <p>ACEDRIVE is an unofficial overlay for Assetto Corsa EVO and is not affiliated with Kunos Simulazioni or 505 Games.</p>
+    <p>Contact: <a href="mailto:acedrive.info@proton.me">acedrive.info@proton.me</a> · <a href="https://discord.gg/zmCVncEGZn">Discord</a></p>
+  </footer>
+</body>
+</html>
